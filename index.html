@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LokRang</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        :root {
+            --bg: #0b0b0b;
+            --text: #ffffff;
+            --card: #1a1a1a;
+            --accent: #6c5ce7;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .navbar {
+            background: #111;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* SEARCH BAR + MAP BUTTON */
+        .nav-search {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-search input {
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: none;
+            width: 170px;
+        }
+
+        .nav-search button, .nav-search .map-button {
+            padding: 8px 14px;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .nav-search .map-button:hover, .nav-search button:hover {
+            background: #574fd6;
+        }
+
+        .hero {
+    position: relative;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Background video */
+.hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Content stays on top */
+.hero-content {
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+        
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: var(--accent);
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .dest-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .dest-card {
+            background: var(--card);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .dest-card img {
+            width: 100%;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">LOKRANG</h1>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- SEARCH BAR + MAP BUTTON -->
+            <div class="nav-search">
+                <input type="text" id="navSearchInput" placeholder="Search destination...">
+                <button id="navSearchBtn">Search</button>
+                <a href="map.html" class="map-button">Map</a>
+            </div>
+
+            <div class="menu-btn" id="menuBtn">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="images.swas/vasu2.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+        <h2>DISCOVER OUR INDIA</h2>
+        <p>Explore beautiful places and unforgettable experiences.</p>
+        <a href="#destinations" class="btn">Explore Now</a>
+    </div>
+</section>
+
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+        <h2 class="section-title">Popular Destinations</h2>
+
+        <div class="dest-grid">
+            <div class="dest-card">
+                <a href="jaipur.html"><img src="images.swas/jaipur.jpg" alt="Jaipur"></a>
+                <h3>Jaipur</h3>
+                <p>City of lights known for art, culture, and romance.</p>
+            </div>
+            <div class="dest-card">
+                <a href="agra.html"><img src="images.swas/agra1.jpg" alt="Agra"></a>
+                <h3>Agra</h3>
+                <p>The city that never sleeps. Modern, vibrant, iconic.</p>
+            </div>
+            <div class="dest-card">
+                <a href="kerela.html"><img src="images.swas/kerela.jpg" alt="Kerela"></a>
+                <h3>Kerela</h3>
+                <p>The city that never sleeps. Modern, vibrant, iconic.</p>
+            </div>
+            <div class="dest-card">
+                <a href="ladakh.html"><img src="images.swas/ladakh.jpg" alt="Ladakh"></a>
+                <h3>Ladakh</h3>
+                <p>The city that never sleeps. Modern, vibrant, iconic.</p>
+            </div>
+            <div class="dest-card">
+                <a href="varanasi.html"><img src="images.swas/varanasi.jpg" alt="Varanasi"></a>
+                <h3>Varanasi</h3>
+                <p>The city that never sleeps. Modern, vibrant, iconic.</p>
+            </div>
+            <div class="dest-card">
+                <a href="munnar.html"><img src="images.swas/munnar.jpg" alt="Munnar"></a>
+                <h3>Munnar Hills</h3>
+                <p>The city that never sleeps. Modern, vibrant, iconic.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2 class="section-title">About Us</h2>
+        <p>
+            TravelGo is your trusted travel partner. We help you discover breathtaking 
+            destinations, plan amazing trips, and create lifelong memories.
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <h2 class="footer-logo">LOKRANG</h2>
+        <p class="footer-tagline">Let’s make your passport jealous!</p>
+
+        <div class="footer-socials">
+            <a href="#">Instagram</a> |
+            <a href="#">YouTube</a> |
+            <a href="#">Facebook</a>
+        </div>
+
+        <p class="footer-copy">💙 Made with love for travelers & wanderers.</p>
+        <p class="footer-rights">© 2025 TravelGo. All Rights Reserved.</p>
+    </footer>
+
+    <!-- SEARCH SCRIPT: REDIRECT TO DESTINATION PAGES -->
+    <script>
+        document.getElementById("navSearchBtn").addEventListener("click", function () {
+            let query = document.getElementById("navSearchInput").value.toLowerCase().trim();
+
+            const destinations = {
+                "jaipur": "jaipur.html",
+                "agra": "agra.html",
+                "kerela": "kerela.html",
+                "ladakh": "ladakh.html",
+                "varanasi": "varanasi.html",
+                "munnar": "munnar.html",
+                "munnar hills": "munnar.html"
+            };
+
+            // Redirect if match found
+            if (destinations[query]) {
+                window.location.href = destinations[query];
+            } else {
+                alert("Destination not found!");
+            }
+        });
+    </script>
+
+</body>
+</html>

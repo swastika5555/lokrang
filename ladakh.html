@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ladakh Travel Guide</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #f2f2f2; color: #333; }
+
+    /* Hero Section */
+    header {
+      background: url(images.swas/ladakh.jpg) center/cover;
+      height: 85vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+    header h1 { font-size: 3rem; text-shadow: 2px 2px 20px black; }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      background: #1f2e2e;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: .3s;
+    }
+    nav a:hover { color: #ffd27f; }
+
+    /* Sections */
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #1f2e2e;
+    }
+
+    /* Grid Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform .3s;
+    }
+    .card:hover {
+      transform: translateY(-7px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .info { padding: 15px; }
+
+    /* Button */
+    .btn {
+      display: block;
+      margin: 30px auto;
+      padding: 12px 25px;
+      background: #1f2e2e;
+      color: #fff;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #345a5a;
+    }
+
+    footer {
+      text-align: center;
+      background: #1f2e2e;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Welcome to Ladakh – Land of High Passes</h1>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#places">Famous Places</a>
+    <a href="#food">Ladakhi Food</a>
+    <a href="#explore">Explore</a>
+  </nav>
+
+  <!-- Famous Places Section -->
+  <section id="places">
+    <h2>Famous Places in Ladakh</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="images.swas/Pangong Lake.jpg" />
+        <div class="info">
+          <h3>Pangong Lake</h3>
+          <p>Crystal blue lake at 14,000 ft, famous for its changing colors and breathtaking views.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images.swas/Magnetic Hill.jpg" />
+        <div class="info">
+          <h3>Magnetic Hill</h3>
+          <p>A gravity-defying hill where vehicles appear to move uphill on their own.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images.swas/Thiksey Monastery.jpg" />
+        <div class="info">
+          <h3>Thiksey Monastery</h3>
+          <p>One of the largest monasteries in Ladakh, known for its stunning architecture and Buddha statue.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Food Section -->
+  <section id="food">
+    <h2>Famous Food of Ladakh</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="images.swas/thukpa-recipe.webp" />
+        <div class="info">
+          <h3>Thukpa</h3>
+          <p>A warm Tibetan noodle soup perfect for Ladakh’s cold climate.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images.swas/Momus (Momos).jpg" />
+        <div class="info">
+          <h3>Momus (Momos)</h3>
+          <p>Steamed dumplings filled with veggies or meat — a local favorite snack.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Section -->
+  <section id="explore">
+    <h2>Interactive Experience</h2>
+    <button class="btn" onclick="showFact()">Click for a Ladakh Fun Fact</button>
+    <p id="fact" style="text-align:center; font-size:1.1rem; margin-top:20px; font-weight:600;"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ladakh Travel Guide | Designed by a Skilled Developer</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    const facts = [
+      "Ladakh has the highest motorable road in the world – Umling La at 19,300 ft!",
+      "The Pangong Lake freezes completely in winter, despite its salinity.",
+      "Ladakh receives the least rainfall in India, making it a cold desert region.",
+      "The region is home to rare wildlife like the snow leopard and Himalayan marmot."
+    ];
+
+    function showFact() {
+      const randomFact = facts[Math.floor(Math.random() * facts.length)];
+      document.getElementById('fact').innerText = randomFact;
+    }
+  </script>
+
+</body>
+</html>

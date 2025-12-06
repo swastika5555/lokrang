@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varanasi Travel Guide</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #fafafa; color: #333; }
+
+    /* Hero Section */
+    header {
+      background: url(images.swas/varanasi.jpg) center/cover;
+      height: 85vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+    header h1 { font-size: 3rem; text-shadow: 2px 2px 25px black; }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      background: #5b1a1a;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: .3s;
+    }
+    nav a:hover { color: #ffddb3; }
+
+    /* Sections */
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #5b1a1a;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-7px); }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .info { padding: 15px; }
+
+    /* Button */
+    .btn {
+      display: block;
+      margin: 30px auto;
+      padding: 12px 25px;
+      background: #5b1a1a;
+      color: #fff;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #8e2d2d; }
+
+    footer {
+      background: #5b1a1a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Welcome to Varanasi – The Spiritual Capital of India</h1>
+  </header>
+
+  <nav>
+    <a href="#places">Famous Places</a>
+    <a href="#food">Famous Food</a>
+    <a href="#explore">Explore</a>
+  </nav>
+
+  <!-- Famous Places -->
+  <section id="places">
+    <h2>Famous Places in Varanasi</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="images.swas/dashashwamedh.jpg" />
+        <div class="info">
+          <h3>Dashashwamedh Ghat</h3>
+          <p>Known for the magnificent Ganga Aarti performed every evening.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images.swas/kashivishwanath.jpg" />
+        <div class="info">
+          <h3>Kashi Vishwanath Temple</h3>
+          <p>One of the most sacred temples dedicated to Lord Shiva.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images.swas/assighat.jpg" />
+        <div class="info">
+          <h3>Assi Ghat</h3>
+          <p>Popular spot for sunrise views, yoga, and cultural activities.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Food Section -->
+  <section id="food">
+    <h2>Famous Food of Varanasi</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="images.swas/kachori-aloo-sabji.jpg" />
+        <div class="info">
+          <h3>Kachori Sabzi</h3>
+          <p>A spicy and flavour-loaded breakfast dish loved across Varanasi.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images.swas/paan1.jpg" />
+        <div class="info">
+          <h3>Banarasi Paan</h3>
+          <p>World-famous cultural delicacy that Varanasi is known for.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Section -->
+  <section id="explore">
+    <h2>Interactive Experience</h2>
+    <button class="btn" onclick="showFact()">Click for a Varanasi Fun Fact</button>
+    <p id="fact" style="text-align:center; font-size:1.1rem; margin-top:20px; font-weight:600;"></p>
+  </section>
+
+  <footer>
+    © 2025 Varanasi Travel Guide | Designed by a Skilled Developer
+  </footer>
+
+  <script>
+    const facts = [
+      "Varanasi is one of the oldest continuously inhabited cities in the world.",
+      "It is believed that taking a dip in the Ganga at Varanasi washes away sins.",
+      "The city's silk weaving industry is globally renowned for Banarasi sarees.",
+      "Varanasi has more than 80 ghats along the Ganga river."
+    ];
+
+    function showFact() {
+      const randomFact = facts[Math.floor(Math.random() * facts.length)];
+      document.getElementById('fact').innerText = randomFact;
+    }
+  </script>
+
+</body>
+</html>

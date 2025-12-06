@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+/* -----------------------------------------------------
+   NAVBAR
+----------------------------------------------------- */
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: 10;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  color: #fff;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* -----------------------------------------------------
+   HERO SECTION
+----------------------------------------------------- */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h2 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff7b00;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* -----------------------------------------------------
+   CONTENT SECTIONS
+----------------------------------------------------- */
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.destinations, .about, .contact {
+  padding: 70px 50px;
+}
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 25px;
+}
+
+.dest-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dest-card img {
+  width: 100%;
+}
+
+.dest-card h3 {
+  padding: 15px;
+  font-size: 22px;
+}
+
+.dest-card p {
+  padding: 0 15px 15px;
+  font-size: 15px;
+}
+
+.about p {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  font-size: 18px;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: #ccc;
+  padding: 20px;
+  text-align: center;
+}
+
+/* -----------------------------------------------------
+   MAP SECTION (NEW)
+----------------------------------------------------- */
+
+.map-container {
+  position: relative;
+  width: 90%;
+  max-width: 1100px;
+  margin: 80px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.map-container img {
+  width: 100%;
+  display: block;
+}
+
+.marker {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 6px; /* space between dot and label */
+    background: none; /* remove box */
+    border: none;     /* remove outline */
+    padding: 0;
+    cursor: pointer;
+    color: black;     /* label color */
+    font-size: 14px;  /* adjust as needed */
+    font-weight: 600;
+}
+
+.marker::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background-color: #6C63FF;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: inline-block;
+}
+
+
+.marker:hover {
+  transform: scale(1.2);
+}
+
+/* ✔ Correct marker alignment using percentage */
+#ladakh   { top: 17%; left: 48%; }
+#jaipur   { top: 55%; left: 41%; }
+#varanasi { top: 58%; left: 62%; }
+
+/* -----------------------------------------------------
+   MOBILE RESPONSIVE
+----------------------------------------------------- */
+@media(max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #222;
+    width: 200px;
+    flex-direction: column;
+    padding: 20px;
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
